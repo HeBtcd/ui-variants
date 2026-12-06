@@ -1,0 +1,32 @@
+{
+  "name": "ui-variants",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency canonical design.json variant synthesizer, state-space expander, and backport differ.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "bin": {
+    "ui-compile": "./src/synthesis/compile-component.mjs",
+    "ui-backport": "./src/backport/cli.mjs",
+    "ui-build-samples": "./src/synthesis/build-samples.mjs",
+    "ui-synthesis-gate": "./src/synthesis/gate.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./synthesis": "./src/synthesis/index.mjs",
+    "./synthesis/align": "./src/synthesis/align.mjs",
+    "./synthesis/build-samples": "./src/synthesis/build-samples.mjs",
+    "./synthesis/compile-component": "./src/synthesis/compile-component.mjs",
+    "./synthesis/gate": "./src/synthesis/gate.mjs",
+    "./synthesis/normalize": "./src/synthesis/normalize.mjs",
+    "./synthesis/operators": "./src/synthesis/operators.mjs",
+    "./synthesis/synthesize": "./src/synthesis/synthesize.mjs",
+    "./backport": "./src/backport/diff.mjs",
+    "./backport/cli": "./src/backport/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"src/**/*.test.mjs\""
+  }
+}

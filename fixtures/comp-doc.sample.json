@@ -1,0 +1,397 @@
+{
+  "schema": "comp-doc/1",
+  "fileKey": "synthetic-file-0001",
+  "observedAt": "2026-11-30T10:00:00+08:00",
+  "pages": [
+    {
+      "id": "100:1",
+      "name": "01_Components"
+    },
+    {
+      "id": "100:2",
+      "name": "02_Lobby"
+    }
+  ],
+  "components": [
+    {
+      "key": "a000000000000000000000000000000000000001",
+      "nodeId": "100:10",
+      "type": "COMPONENT_SET",
+      "name": "Button/Primary",
+      "pageId": "100:1",
+      "propDefs": {
+        "Availability#1:0": {
+          "type": "VARIANT",
+          "name": "Availability",
+          "options": [
+            "Enabled",
+            "Disabled"
+          ]
+        },
+        "State#1:1": {
+          "type": "VARIANT",
+          "name": "State",
+          "options": [
+            "Idle",
+            "Hover"
+          ]
+        },
+        "label#2:0": {
+          "type": "TEXT",
+          "name": "label"
+        },
+        "showIcon#3:0": {
+          "type": "BOOLEAN",
+          "name": "showIcon"
+        },
+        "icon#4:0": {
+          "type": "INSTANCE_SWAP",
+          "name": "icon",
+          "preferredValues": []
+        }
+      },
+      "variants": [
+        {
+          "key": "a000000000000000000000000000000000000003",
+          "nodeId": "100:20",
+          "name": "Availability=Enabled, State=Idle",
+          "vp": {
+            "Availability": "Enabled",
+            "State": "Idle"
+          },
+          "exposed": [
+            "icon"
+          ],
+          "fonts": [
+            "Inter/Regular"
+          ],
+          "clipsContent": false,
+          "tree": [
+            {
+              "id": "100:21",
+              "name": "Content",
+              "type": "FRAME",
+              "visible": true,
+              "layoutMode": "HORIZONTAL",
+              "layoutPositioning": "AUTO",
+              "children": [
+                {
+                  "id": "100:22",
+                  "name": "label",
+                  "type": "TEXT",
+                  "visible": true,
+                  "characters": "Action",
+                  "fontName": "Inter/Regular",
+                  "bindings": {
+                    "characters": "label"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "100:23",
+                  "name": "icon",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "componentKey": "a000000000000000000000000000000000000002",
+                  "exposed": true,
+                  "bindings": {
+                    "component": "icon",
+                    "visible": "showIcon"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "100:24",
+              "name": "Hover",
+              "type": "FRAME",
+              "visible": false,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            },
+            {
+              "id": "100:25",
+              "name": "Disable",
+              "type": "FRAME",
+              "visible": false,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "key": "a000000000000000000000000000000000000004",
+          "nodeId": "100:30",
+          "name": "Availability=Enabled, State=Hover",
+          "vp": {
+            "Availability": "Enabled",
+            "State": "Hover"
+          },
+          "exposed": [
+            "icon"
+          ],
+          "fonts": [
+            "Inter/Regular"
+          ],
+          "clipsContent": false,
+          "tree": [
+            {
+              "id": "100:31",
+              "name": "Content",
+              "type": "FRAME",
+              "visible": true,
+              "layoutMode": "HORIZONTAL",
+              "layoutPositioning": "AUTO",
+              "children": [
+                {
+                  "id": "100:32",
+                  "name": "label",
+                  "type": "TEXT",
+                  "visible": true,
+                  "characters": "Action",
+                  "fontName": "Inter/Regular",
+                  "bindings": {
+                    "characters": "label"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "100:33",
+                  "name": "icon",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "componentKey": "a000000000000000000000000000000000000002",
+                  "exposed": true,
+                  "bindings": {
+                    "component": "icon",
+                    "visible": "showIcon"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "100:34",
+              "name": "Hover",
+              "type": "FRAME",
+              "visible": true,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            },
+            {
+              "id": "100:35",
+              "name": "Disable",
+              "type": "FRAME",
+              "visible": false,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "key": "a000000000000000000000000000000000000005",
+          "nodeId": "100:40",
+          "name": "Availability=Disabled, State=Idle",
+          "vp": {
+            "Availability": "Disabled",
+            "State": "Idle"
+          },
+          "exposed": [
+            "icon"
+          ],
+          "fonts": [
+            "Inter/Regular"
+          ],
+          "clipsContent": false,
+          "tree": [
+            {
+              "id": "100:41",
+              "name": "Content",
+              "type": "FRAME",
+              "visible": true,
+              "layoutMode": "HORIZONTAL",
+              "layoutPositioning": "AUTO",
+              "children": [
+                {
+                  "id": "100:42",
+                  "name": "label",
+                  "type": "TEXT",
+                  "visible": true,
+                  "characters": "Action",
+                  "fontName": "Inter/Regular",
+                  "bindings": {
+                    "characters": "label"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "100:43",
+                  "name": "icon",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "componentKey": "a000000000000000000000000000000000000002",
+                  "exposed": true,
+                  "bindings": {
+                    "component": "icon",
+                    "visible": "showIcon"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "100:44",
+              "name": "Hover",
+              "type": "FRAME",
+              "visible": false,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            },
+            {
+              "id": "100:45",
+              "name": "Disable",
+              "type": "FRAME",
+              "visible": true,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            }
+          ]
+        },
+        {
+          "key": "a000000000000000000000000000000000000006",
+          "nodeId": "100:50",
+          "name": "Availability=Disabled, State=Hover",
+          "vp": {
+            "Availability": "Disabled",
+            "State": "Hover"
+          },
+          "exposed": [
+            "icon"
+          ],
+          "fonts": [
+            "Inter/Regular"
+          ],
+          "clipsContent": false,
+          "tree": [
+            {
+              "id": "100:51",
+              "name": "Content",
+              "type": "FRAME",
+              "visible": true,
+              "layoutMode": "HORIZONTAL",
+              "layoutPositioning": "AUTO",
+              "children": [
+                {
+                  "id": "100:52",
+                  "name": "label",
+                  "type": "TEXT",
+                  "visible": true,
+                  "characters": "Action",
+                  "fontName": "Inter/Regular",
+                  "bindings": {
+                    "characters": "label"
+                  },
+                  "children": []
+                },
+                {
+                  "id": "100:53",
+                  "name": "icon",
+                  "type": "INSTANCE",
+                  "visible": true,
+                  "componentKey": "a000000000000000000000000000000000000002",
+                  "exposed": true,
+                  "bindings": {
+                    "component": "icon",
+                    "visible": "showIcon"
+                  },
+                  "children": []
+                }
+              ]
+            },
+            {
+              "id": "100:54",
+              "name": "Hover",
+              "type": "FRAME",
+              "visible": false,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            },
+            {
+              "id": "100:55",
+              "name": "Disable",
+              "type": "FRAME",
+              "visible": true,
+              "layoutPositioning": "ABSOLUTE",
+              "constraints": {
+                "horizontal": "STRETCH",
+                "vertical": "STRETCH"
+              },
+              "children": []
+            }
+          ]
+        }
+      ],
+      "root": null,
+      "deps": [
+        {
+          "name": "Icon/Default",
+          "key": "a000000000000000000000000000000000000002",
+          "remote": false,
+          "swapOnly": false
+        }
+      ]
+    }
+  ],
+  "instanceUsage": [
+    {
+      "pageId": "100:2",
+      "nodeId": "100:201",
+      "mainComponentKey": "a000000000000000000000000000000000000003",
+      "setKey": "a000000000000000000000000000000000000001",
+      "overriddenKeys": []
+    },
+    {
+      "pageId": "100:2",
+      "nodeId": "100:202",
+      "mainComponentKey": "a000000000000000000000000000000000000004",
+      "setKey": "a000000000000000000000000000000000000001",
+      "overriddenKeys": []
+    },
+    {
+      "pageId": "100:1",
+      "nodeId": "100:203",
+      "mainComponentKey": "a000000000000000000000000000000000000002",
+      "setKey": null,
+      "overriddenKeys": []
+    }
+  ]
+}
