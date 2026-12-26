@@ -1,22 +1,21 @@
 # ui-variants
 
-Zero-dependency Node.js ESM library and CLIs for component variant sample synthesis, canonical `design.json` state-space expansion, and backport diffing.
+[English](README.md) / [简体中文](README.zh-CN.md)
 
-## Requirements
+Zero-dependency Node.js synthesizer that turns `design.json` samples into editable state matrices and diffs edits into backport patches.
 
-- Node.js `>=22.11.0`
+* Checks override addressability in [`gate.mjs`](src/synthesis/gate.mjs) and extracts samples via [`build-samples.mjs`](src/synthesis/build-samples.mjs)
+* Infers variant grammars and expands editable `design.json` + `manifest.json` grids in [`compile-component.mjs`](src/synthesis/compile-component.mjs)
+* Diffs edited grids in [`diff.mjs`](src/backport/diff.mjs), emitting `candidates.stateSpacePatch` (`variantRules`, `addedVariants`, `forbidden`) without touching sources
 
-## Exports
+## Getting Started
 
-- `.` (`./src/index.mjs`): re-exports `./synthesis`, `expandStateSpaceToPage`, `STATE_SPACE_SCHEMA`, `DEFAULT_PLACEMENT`, `diffForBackport`, and `BACKPORT_SCHEMA`.
-- `./synthesis` (`./src/synthesis/index.mjs`): `normalizeSample`, `normalizeSamples`, `countNodes`, `alignSamples`, `walkSkeleton`, `inferOperators`, `correlateVisibility`, `triggerMatchesState`, `sampleCoversState`, `synthesizeComponentSet`, `compileComponent`, `compileSynthesizedComponent`, `compileSynthesizedSamples`, `expandStateSpaceToPage`, `writeComponentBundle`, `STATE_SPACE_SCHEMA`, `DEFAULT_PLACEMENT`.
-- `./synthesis/build-samples` (`./src/synthesis/build-samples.mjs`): `selectTargetComponent`, `buildSynthesisInputs`, `buildFrameworkFromSamples`, `main`.
-- `./synthesis/gate` (`./src/synthesis/gate.mjs`): `checkOverrideAddresses`, `runGate`, `main`.
-- `./backport` (`./src/backport/diff.mjs`): `diffForBackport`, `BACKPORT_SCHEMA`.
-- `./backport/cli` (`./src/backport/cli.mjs`): `parseCliArgs`, `main`.
-
-## Test
+Requires Node.js 22.11+.
 
 ```sh
 npm test
+node src/synthesis/compile-component.mjs --comp-doc fixtures/comp-doc.sample.json --name Button/Primary --out out
+node src/backport/cli.mjs --before out/synthetic-file-0001/design.json --after out/synthetic-file-0001/design.json --out out/diff.json
 ```
+
+API: [`src/index.mjs`](src/index.mjs). Fixture: [`comp-doc.sample.json`](fixtures/comp-doc.sample.json). [MIT](LICENSE).
